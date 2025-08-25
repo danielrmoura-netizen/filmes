@@ -1,0 +1,39 @@
+{
+  "filmes": [
+    {
+      "titulo": "Interestelar",
+      "diretor": "Christopher Nolan",
+      "ano": 2014,
+      "genero": "Ficção Científica",
+      "nota": 9.0
+    },
+    {
+      "titulo": "O Senhor dos Anéis",
+      "diretor": "Peter Jackson",
+      "ano": 2001,
+      "genero": "Fantasia",
+      "nota": 9.2
+    },
+    {
+      "titulo": "Matrix",
+      "diretor": "Irmãos Wachowski",
+      "ano": 1999,
+      "genero": "Ação",
+      "nota": 8.7
+    },
+    {
+      "titulo": "Coco",
+      "diretor": "Lee Unkrich",
+      "ano": 2017,
+      "genero": "Animação",
+      "nota": 8.4
+    },
+    {
+      "titulo": "Homem-Aranha: Sem Volta para Casa",
+      "diretor": "Jon Watts",
+      "ano": 2021,
+      "genero": "Aventura",
+      "nota": 8.3
+    }
+  ]
+}
